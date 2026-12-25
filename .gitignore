@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+clave.txt
+operaciones.json
+operaciones.json.*
+*-operaciones.json
+data/
+backups/
+*.log
+.DS_Store
+Thumbs.db

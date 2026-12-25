@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172623">
+  <title>Operaciones de taller · Rectifrenos Cochis</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand"><span class="logo" aria-hidden="true">R</span><div><strong id="brand"></strong><small>Centro de operaciones</small></div></div>
+      <nav id="nav" aria-label="Navegación principal"></nav>
+      <div class="workspace">
+        <label for="profile">Espacio de trabajo</label>
+        <select id="profile"></select>
+        <small id="connection" role="status">Conectando al servidor…</small>
+      </div>
+    </aside>
+    <main id="main"></main>
+  </div>
+  <dialog id="dialog"></dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>
